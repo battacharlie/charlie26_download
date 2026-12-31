@@ -1,5 +1,6 @@
 ## Novità
 
+- **Ponte con la VPS (2.3)**: il programma di regia può collegarsi in uscita a un evento Charlie26 su internet, così chi è collegato dalla SIM e chi è sul Wi-Fi della sala si sentono sugli stessi canali (abbinati per nome) e vedono i nomi di chi parla, con il video del program verso la VPS a scelta. Si imposta dalla scheda *Ponte VPS* della console; serve la licenza e la stessa versione sulla VPS. Funziona anche su Mac (chip Apple e Intel).
 - **Nuovi limiti della versione gratuita (2.2)**: 4 ore a ogni avvio (prima 2), al massimo 2 canali (Produzione compresa), 4 collegamenti insieme (la regia più 3 telefoni, prima 5 telefoni) e solo nella rete locale, senza accesso da internet. La licenza annuale (50 €/anno) toglie tutti i limiti. Se un evento salvato ha più canali del consentito, la regia deve eliminare quelli in più (o inserire la licenza) prima che i telefoni possano collegarsi.
 - **App Android firmata**: da questa versione l'APK ha una firma stabile, quindi gli aggiornamenti si installano sopra la versione precedente. Se hai l'app di una versione precedente, disinstallala una volta sola prima di installare questa.
 - **Condizioni d'uso** (mostrate dall'installer) aggiornate con la versione gratuita e la licenza annuale.
